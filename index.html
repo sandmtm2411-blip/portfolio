@@ -1,0 +1,270 @@
+<!doctype html>
+<html>
+<head>
+  <title>Portfolio</title>
+  <style>
+    html { 
+      scroll-behavior: smooth; 
+    }
+    #about, #personal, #education, #skills, #hobby, #contact 
+    { 
+      scroll-margin-top: 140px; 
+    }
+    body {
+      background-color: rgb(193, 226, 236);
+      font-family: 'Times New Roman', Times, serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(navy, rgb(17, 17, 65));
+      text-align: center;
+      color: white;
+      padding: 20px;
+      z-index: 1000;
+      width: 100%;
+      position: fixed;
+      top: 0;
+      left: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: yellow;
+      font-size: 25px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+      padding: 20px;
+      margin: 20px;
+    }
+    aside {
+      background: linear-gradient(navy, #008080);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      float: left;
+      border-radius: 20px;
+      width: 30%;
+      margin-right: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-top: 10px;
+      border: 3px solid white;
+    }
+    .size {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-top: 10px;
+      border: 3px solid white;
+    }
+    table {
+      border-collapse: collapse;
+      width: 85%;
+      text-align: center;
+    }
+    th, td {
+      border: 1px solid white;
+      padding: 10px;
+    }
+    h2 { 
+      margin-top: 0; 
+    }
+    footer {
+      background: linear-gradient(navy, rgb(17, 17, 65));
+      text-align: center;
+      color: white;
+      padding: 12px;
+      clear: both;
+      font-weight: bold;
+    }
+    input, textarea {   
+      width: 70%; padding: 6px; 
+    }
+    #text { 
+      font-size: 25px; 
+      font-weight: bold; 
+    }
+    .cert-container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .cert {
+      width: 350px;
+      height: 270px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .cert:hover { 
+      transform: scale(2.0); 
+    }
+  </style>
+</head> 
+<body>
+<header>
+  <h2 id="text"></h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#personal">Personal info</a>
+    <a href="#education">Education Details</a>
+    <a href="#skills">Skills</a>
+    <a href="#certificate">Certificates</a>
+    <a href="#hobby">Hobbies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<h2 id="about" style="padding-top:160px;">👧 About Me</h2>
+<div class="card" style="background: linear-gradient(#008080,#142b2b); color: white;">
+  <p>
+    Hi, I am Sandhiya, an Information Technology student with interest in web development.
+    I enjoy creating websites using HTML, CSS, and JavaScript.
+    My goal is to become a skilled IT professional.
+  </p>
+</div>
+<h2 id="education">🎓 Educational Details</h2>
+<div class="card" style="background: linear-gradient(#008080,#142b2b); color: white;">
+  <table>
+    <tr>
+      <th>S.No</th>
+      <th>Qualification</th>
+      <th>Score</th>
+      <th>Institution</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>SSLC</td>
+      <td>449 (school first)</td>
+      <td>GOVT High School, Manbarai</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>HSC</td>
+      <td>554 (class first)</td>
+      <td>Trichirappalli District Government Model School</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>B.Tech (IT)</td>
+      <td>7.94 CGPA</td>
+      <td>Sri Venkateswara College of Engineering</td>
+    </tr>
+  </table>
+</div>
+<h2 id="skills">👩‍💻 Technical Skills</h2>
+<div class="card" style="background: linear-gradient(#008080,#142b2b); color: white;">
+  <ul>
+    <p style="font-size: 20px;"><b>I know the basics of</b></p>
+    <li>C</li>
+    <li>C++</li>
+    <li>JavaScript</li>
+    <li>HTML & CSS</li>
+    <li>SQL</li>
+    <li>Data Structures and Algorithms Using C</li>
+  </ul>
+</div>
+<h2 id="certificate">📜 Certificates</h2>
+<div class="card" style="background: linear-gradient(#008080,#142b2b); color: white;">
+  <div class="cert-container">
+    <a href="images/cert1.jpg" target="_blank">
+      <img src="images/cert1.jpg" class="cert">
+    </a>
+    <a href="images/cert2.jpg" target="_blank">
+      <img src="images/cert2.jpg" class="cert">
+    </a>
+    <a href="images/cert3.jpg" target="_blank">
+      <img src="images/cert3.jpg" class="cert">
+    </a>
+    <a href="images/cert4.jpg" target="_blank">
+      <img src="images/cert4.jpg" class="cert">
+    </a>
+    <a href="images/cert5.jpg" target="_blank">
+      <img src="images/cert5.jpg" class="cert">
+    </a>
+    <a href="images/cert6.jpg" target="_blank">
+      <img src="images/cert6.jpg" class="cert">
+    </a>
+  </div>
+</div>
+<h2 id="hobby">🧩Hobbies</h2>
+<div class="card" style="background: linear-gradient(#008080,#142b2b); color: white;">
+  <ul>
+    <li>✏️ Drawing</li>
+    <li>📖 Reading Stories</li>
+    <li>🎧 Listening to Music</li>
+  </ul>
+</div>
+<div class="card" style="overflow: hidden;">
+  <aside id="personal">
+    <img src="images/image.jpg">
+    <p><b>SANDHIYA G</b></p>
+    <p>IT Student</p>
+    <p style="font-size: large;"><b>Reach me easily by tapping the icons below!</b></p>
+    <p>
+      <a href="mailto:sandmtm2411@gmail.com" target="_blank"><img src="images/mail.jpg" class="size"></a>
+      <a href="https://wa.me/918681083176" target="_blank"><img src="images/what.jpg" class="size"></a>
+      <a href="https://www.instagram.com/sandhiyaa._.2" target="_blank"><img src="images/insta.png" class="size"></a>
+      <a href="https://www.linkedin.com/in/sandhiya-g-06941a329" target="_blank"><img src="images/link.jpg" class="size"></a></p>
+  </aside>
+  <div class="card" style="background: linear-gradient(#008080,#142b2b); color: white; float: right; width: 55%;">
+    <h2 id="contact">☎️ Contact Form</h2>
+    <form action="https://script.google.com/macros/s/AKfycbxiNMU3ZxnMKnOlx4cYnGzzKQaVM4hDrdPlf7-_hoFsYxqu6iovXnreuCjvUTSON_Sl/exec"
+      method="POST"
+      target="_self"
+      onsubmit="return check()">
+      <p>Name:<br><input type="text" id="name" name="name"></p>
+      <p>Email:<br><input type="text" id="email" name="email"></p>
+      <p>Your Query:<br><textarea id="message" name="message" rows="4" cols="30" placeholder="Write your query"></textarea></p>
+      <button type="submit" style="background-color: #00bfae; color: white;"><b>Submit</b></button>
+    </form>
+  </div>
+</div>
+<footer>
+  <p>@My Portfolio<br>Designed by Sandhiya</p>
+</footer>
+<script>
+  let text = "WELCOME TO MY PORTFOLIO";
+  let index = 0;
+  function type() {
+    if (index < text.length) {
+      document.getElementById("text").innerHTML += text.charAt(index);
+      index++;
+      setTimeout(type, 200);
+    }
+  }
+  type();
+  function check() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let query = document.getElementById("message").value;
+
+    if(name == "" || email == "" || query == ""){
+      alert("Please fill all fields!");
+      return false;
+    }
+    if(!email.includes("@") || !email.includes(".")){
+      alert("Invalid email format!");
+      return false;
+    }
+    alert("Form submitted successfully!");
+    return true;
+  }
+</script>
+</body>
+</html>
